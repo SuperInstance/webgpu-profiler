@@ -69,15 +69,15 @@
     "@types/node": "^26.6.12",
     "@typescript-eslint/eslint-plugin": "^8.77.0",
     "@typescript-eslint/parser": "^8.77.0",
-    "@vitest/coverage-v8": "^5.1.2",
-    "@vitest/ui": "^1.6.1",
+    "@vitest/coverage-v8": "^4.1.12",
+    "@vitest/ui": "^4.1.12",
     "eslint": "^10.16.0",
     "globals": "^17.15.1",
     "jsdom": "^27.4.0",
     "prettier": "^3.10.3",
     "tsup": "^8.5.1",
     "typescript": "^5.3.0",
-    "vitest": "^1.6.1"
+    "vitest": "^4.1.12"
   },
   "engines": {
     "node": ">=18.0.0"
